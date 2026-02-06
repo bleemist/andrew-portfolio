@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muyanja Andrew | Professional Portfolio</title>
+<style>
+body {margin:0;font-family:Arial, Helvetica, sans-serif;background:#0b3d91;color:white;scroll-behavior:smooth;}
+header {position:fixed;width:100%;top:0;background:#0b3d91;padding:15px 0;z-index:1000;box-shadow:0 2px 10px rgba(0,0,0,0.3);} 
+nav {display:flex;justify-content:center;gap:40px;}
+nav a {color:white;text-decoration:none;font-weight:bold;transition:0.3s;}
+nav a:hover {color:#ff8c00;}
+section {padding:120px 10% 80px 10%;min-height:100vh;}
+h1,h2 {color:#ff8c00;}
+.card {background:white;color:#0b3d91;padding:25px;border-radius:10px;margin:20px 0;box-shadow:0 5px 15px rgba(0,0,0,0.2);} 
+button {background:#ff8c00;border:none;padding:10px 20px;color:white;font-weight:bold;border-radius:5px;cursor:pointer;}
+.fade-in {opacity:0;transform:translateY(40px);transition:1s;}
+.fade-in.visible {opacity:1;transform:translateY(0);} 
+footer {text-align:center;padding:20px;background:#062a63;}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<a href="#home">Home</a>
+<a href="#company">Company</a>
+<a href="#bio">Bio</a>
+<a href="#career">Career</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section id="home">
+<h1>Welcome to Muyanja Andrew's Professional World</h1>
+<p class="fade-in">Leader. Innovator. Technologist.</p>
+<button onclick="document.getElementById('bio').scrollIntoView({behavior:'smooth'})">Discover My Journey</button>
+</section>
+
+<section id="company">
+<h2>Companies & Projects</h2>
+<div class="card fade-in"><h3>Ourvis</h3><p>AI Voice Interaction System enabling natural speech task execution.</p></div>
+<div class="card fade-in"><h3>NUVA</h3><p>Innovative digital solution built to solve real-world coordination challenges.</p></div>
+<div class="card fade-in"><h3>Skideey</h3><p>Creative digital platform designed for engagement and user-centered innovation.</p></div>
+<div class="card fade-in"><h3>AI Assistant Prototypes</h3><p>Python-based experimental systems supporting automation and voice AI learning.</p></div>
+</section>
+
+<section id="bio">
+<h2>Bio</h2>
+<div class="card fade-in">
+<p>Muyanja Andrew is a Ugandan technology innovator, student leader, and entrepreneur whose journey reflects discipline, vision, and leadership growth from secondary school to university governance and technological entrepreneurship. He served as Class Prefect at Masaka Secondary School, Off-Campus Prefect at A-Level, and later Deputy Speaker of KYUGOSSA at Kyambogo University. These roles shaped his governance skills, decision-making capacity, and ability to lead teams with integrity.</p>
+<p>His academic background in Physics, Mathematics, and Technical Drawing developed strong analytical thinking, which later influenced his work in AI systems and automation. Andrew believes leadership and technology must work together to produce meaningful solutions. This philosophy led to the creation of multiple projects including Ourvis, NUVA, Skideey, and several AI prototypes focused on voice interaction and automation.</p>
+<p>His vision centers on African innovation, youth empowerment, and ethical technology development, positioning him as a rising leader blending governance experience with digital transformation initiatives.</p>
+</div>
+</section>
+
+<section id="career">
+<h2>Future Career Vision</h2>
+<div class="card fade-in">
+<p>Andrew plans to expand AI-driven systems across Africa, build technology companies that empower communities, and create scalable platforms that improve communication, automation, and digital inclusion.</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="card fade-in">
+<p>Email: andrew@example.com</p>
+<p>Phone: +256 XXX XXX XXX</p>
+<p>Location: Uganda</p>
+</div>
+</section>
+
+<footer>
+© 2026 Muyanja Andrew | Professional Portfolio
+</footer>
+
+<script>
+const faders = document.querySelectorAll('.fade-in');
+window.addEventListener('scroll', () => {
+faders.forEach(el => {
+const rect = el.getBoundingClientRect().top;
+if(rect < window.innerHeight - 100){el.classList.add('visible');}
+});
+});
+</script>
+
+</body>
+</html>
